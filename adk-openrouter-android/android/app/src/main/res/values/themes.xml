@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.AdkChat" parent="Theme.AppCompat.Light.NoActionBar"/>
+</resources>

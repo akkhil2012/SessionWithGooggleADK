@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+.venv/
+venv/
+ENV/
+env/
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+coverage.xml
+htmlcov/
+.tox/
+.cache/
+.pytype/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# FastAPI / Uvicorn / server
+*.log
+*.db
+*.sqlite3
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Android
+.gradle/
+/local.properties
+/.idea/
+*.iml
+/build/
+**/build/
+.cxx/
+.externalNativeBuild/
+captures/
+*.keystore
+android/app/debug.keystore
+
+# JetBrains
+*.iws
+*.ipr
+
+# Misc
+*.swp
+*~
